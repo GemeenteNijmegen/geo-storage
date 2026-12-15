@@ -1,5 +1,6 @@
+import { readFileSync } from 'fs';
 import { PermissionsBoundaryAspect } from '@gemeentenijmegen/aws-constructs';
-import { getNodeVersion } from '@gemeentenijmegen/projen-project-type';
+//import { getNodeVersion } from '@gemeentenijmegen/projen-project-type';
 import { Aspects, Stack, StackProps, Tags, pipelines } from 'aws-cdk-lib';
 import { BuildSpec } from 'aws-cdk-lib/aws-codebuild';
 import { PipelineType } from 'aws-cdk-lib/aws-codepipeline';
@@ -59,7 +60,8 @@ export class PipelineStack extends Stack {
           phases: {
             install: {
               'runtime-versions': {
-                nodejs: getNodeVersion(),
+                nodejs: readFileSync('.nvmrc', 'utf-8').trim(), // tijdelijk om lokale deploys te voorkomen
+                // nodejs: getNodeVersion(),
               },
             },
           },
