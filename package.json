@@ -47,17 +47,17 @@
     "eslint-plugin-import": "^2.32.0",
     "jest": "^30",
     "jest-junit": "^17",
-    "projen": "^0.105.43",
+    "projen": "^0.105.46",
     "ts-jest": "^29",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.0"
   },
   "dependencies": {
-    "@aws-sdk/client-kms": "^3.1195.0",
-    "@aws-sdk/client-s3": "^3.1195.0",
-    "@gemeentenijmegen/aws-constructs": "^0.0.58",
+    "@aws-sdk/client-kms": "^3.1197.0",
+    "@aws-sdk/client-s3": "^3.1197.0",
+    "@gemeentenijmegen/aws-constructs": "^0.0.59",
     "@gemeentenijmegen/cross-region-parameters": "^0.0.12",
-    "@gemeentenijmegen/dnssec-record": "^0.0.51",
+    "@gemeentenijmegen/dnssec-record": "^0.0.52",
     "@gemeentenijmegen/projen-project-type": "^1.16.7",
     "aws-cdk-lib": "^2.1.0",
     "constructs": "^10.5.1"
